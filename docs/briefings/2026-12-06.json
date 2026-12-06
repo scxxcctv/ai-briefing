@@ -1,0 +1,2535 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T10:00:45+08:00",
+  "model": "deepseek-chat",
+  "briefing_summary": "今日AI领域动态密集，模型发布与基础研究双双迎来重磅进展。研究前沿方面，Anthropic公开Claude预训练loss曲线，显示算力消耗远低预期，为高效训练提供新参照；OpenAI则宣称证伪四维光滑庞加莱猜想并连发6篇数学论文，引发学界高度关注。模型发布同样活跃：国产开源15B模型达到奥数金牌水平且手机可运行，阿里推出支持百万上下文的Qwen4-35B-A3B开源MoE模型，MiniMax更发布2.74万亿参数开源MoE模型M4，开源生态竞争白热化。投融资端，Devin母公司Cognition估值飙升至780亿美元，成为资本追逐焦点。政策监管方面，黄仁勋在参议院听证会信誉受损，沃伦呼吁起诉，叠加华为在中国市场替代效应增强，英伟达面临多重压力。应用层，Chrome DevTools推出MCP工具赋能编程代理，Unsloth发布本地LLM训练UI，开发者工具链持续完善。",
+  "total_items": 70,
+  "categories": {
+    "模型发布": {
+      "count": 12,
+      "items": [
+        "24cae9adfe7d",
+        "5d6a0465e588",
+        "2b38f1fcb1e6",
+        "3b76f1bf3317",
+        "36c6dea812ce",
+        "4e55cb51d185",
+        "cdc538db2612",
+        "71fc740511f6",
+        "83fd81e81dbf",
+        "3d0950543a5c",
+        "8a68a59017f4",
+        "6c267b10d32c"
+      ]
+    },
+    "应用产品": {
+      "count": 9,
+      "items": [
+        "c527d92fc905",
+        "a7cc35a5e9cd",
+        "65b7f9368fa1",
+        "ae38ed868ed7",
+        "99fc45d658ea",
+        "c794277db33f",
+        "8e8e4793ea86",
+        "fccf85397fd7",
+        "9fbc7dd32461"
+      ]
+    },
+    "研究前沿": {
+      "count": 17,
+      "items": [
+        "e8c77fa96129",
+        "a5649195289f",
+        "d1e0e7de7deb",
+        "191d5a6b108c",
+        "a70cd130f0e8",
+        "2778b9c42af8",
+        "2c76a05cbc8b",
+        "9e17b9588111",
+        "10cbb8c591be",
+        "27eae25938b8",
+        "47b9e0e3c8b1",
+        "b17a564d9d9f",
+        "06b6ffd353d1",
+        "d07eb2ae65a2",
+        "02e0e9b25a0c",
+        "5ff53418fc80",
+        "859ef647d112"
+      ]
+    },
+    "投融资": {
+      "count": 4,
+      "items": [
+        "ca3e20307628",
+        "b25f4a49c90d",
+        "6d5f5a0db50b",
+        "4b9689745b4c"
+      ]
+    },
+    "政策监管": {
+      "count": 12,
+      "items": [
+        "03c240c01946",
+        "03c3f1466a04",
+        "4016bf5dd5dc",
+        "088529911cc6",
+        "094a26be589f",
+        "acb6cc195521",
+        "329fd62ef987",
+        "ab8c9e63fb53",
+        "01b7bcc50605",
+        "b1130ae7ad1b",
+        "8ae128b5dc07",
+        "9a7b92cb0b91"
+      ]
+    },
+    "商业商机": {
+      "count": 16,
+      "items": [
+        "0a6c150be47d",
+        "e6bddb87a10e",
+        "3cd53625d633",
+        "4ef04fe3b3c6",
+        "01d12cf5b2cb",
+        "8d9289d0ecf5",
+        "d17812d1d7f7",
+        "f77383736d74",
+        "94b8579b4b68",
+        "a05b1681d300",
+        "cfc1a6b98ef3",
+        "83195647a241",
+        "6331c33a5b07",
+        "f4e112a59209",
+        "95413d25792b",
+        "41f720c573dd"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "c527d92fc905",
+      "title_zh": "Infisical开源平台：保护密钥、证书与AI代理安全",
+      "title_en": "Infisical/infisical (TypeScript, ★31,991)",
+      "summary_zh": "Infisical是一个开源平台，专注于保护密钥、证书、访问权限以及AI代理的安全。该项目在GitHub上获得超过3.1万星标，反映出开发者对AI时代安全基础设施的高度关注。",
+      "source_name": "GitHub Trending",
+      "source_url": "https://github.com/Infisical/infisical",
+      "published_at": "2026-12-06T01:59:15.858946+00:00",
+      "category": "应用产品",
+      "subcategory": "安全与隐私",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Infisical"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "secrets management",
+          "AI Agents",
+          "certificate management"
+        ]
+      },
+      "tags": [
+        "开源",
+        "安全",
+        "密钥管理",
+        "AI代理",
+        "GitHub Trending"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "a7cc35a5e9cd",
+      "title_zh": "omlx：面向Apple Silicon的LLM推理服务器，支持连续批处理与SSD缓存",
+      "title_en": "jundot/omlx (Python, ★24,500)",
+      "summary_zh": "omlx是一个专为Apple Silicon设计的LLM推理服务器，支持连续批处理和SSD缓存，可通过macOS菜单栏进行管理。该项目获得2.45万星标，为Mac用户提供本地化大模型推理方案。",
+      "source_name": "GitHub Trending",
+      "source_url": "https://github.com/jundot/omlx",
+      "published_at": "2026-12-06T01:59:15.858946+00:00",
+      "category": "应用产品",
+      "subcategory": "AI基础设施",
+      "importance": 3,
+      "entities": {
+        "companies": [],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "LLM inference",
+          "continuous batching",
+          "SSD caching",
+          "Apple Silicon"
+        ]
+      },
+      "tags": [
+        "LLM推理",
+        "Apple Silicon",
+        "本地部署",
+        "开源",
+        "macOS"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "65b7f9368fa1",
+      "title_zh": "Unsloth推出本地UI：运行和训练LLM与扩散模型",
+      "title_en": "unslothai/unsloth (Python, ★81,241)",
+      "summary_zh": "Unsloth发布本地UI工具，支持运行和训练大语言模型及扩散模型，兼容GGUF、MLX格式，并支持Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX等模型。GitHub星标超8.1万。",
+      "source_name": "GitHub Trending",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "published_at": "2026-12-06T01:59:15.858946+00:00",
+      "category": "应用产品",
+      "subcategory": "AI开发工具",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Unsloth"
+        ],
+        "models": [
+          "Qwen4",
+          "DeepSeek-V4.1",
+          "MiniMax-H3",
+          "Gemma 4",
+          "FLUX"
+        ],
+        "people": [],
+        "technologies": [
+          "GGUF",
+          "MLX",
+          "LLM training",
+          "diffusion models"
+        ]
+      },
+      "tags": [
+        "模型训练",
+        "本地部署",
+        "开源",
+        "扩散模型",
+        "LLM"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "ae38ed868ed7",
+      "title_zh": "free-claude-code：免费使用Claude Code等多款AI编程工具",
+      "title_en": "Alishahryar1/free-claude-code (Python, ★77,324)",
+      "summary_zh": "该项目提供免费使用Claude Code、Codex、Antigravity、VSCode、Pi、OpenCode等十余款AI编程工具的方案，号称提供13亿以上免费token，支持终端、应用、IDE、手机及浏览器多端使用。",
+      "source_name": "GitHub Trending",
+      "source_url": "https://github.com/Alishahryar1/free-claude-code",
+      "published_at": "2026-12-06T01:59:15.858946+00:00",
+      "category": "应用产品",
+      "subcategory": "AI编程",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Anthropic",
+          "OpenAI"
+        ],
+        "models": [
+          "Claude Code",
+          "Codex"
+        ],
+        "people": [],
+        "technologies": [
+          "multi-harness",
+          "multi-model",
+          "browser sessions"
+        ]
+      },
+      "tags": [
+        "AI编程",
+        "免费token",
+        "开源",
+        "多模型",
+        "开发工具"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "99fc45d658ea",
+      "title_zh": "Chrome DevTools推出MCP工具，赋能编程代理",
+      "title_en": "ChromeDevTools/chrome-devtools-mcp (TypeScript, ★61,005)",
+      "summary_zh": "Chrome DevTools团队发布chrome-devtools-mcp项目，为编程代理提供Chrome开发者工具能力。该项目获得6.1万星标，标志着浏览器调试工具与AI编程代理的深度融合。",
+      "source_name": "GitHub Trending",
+      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "published_at": "2026-12-06T01:59:15.858946+00:00",
+      "category": "应用产品",
+      "subcategory": "AI编程",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Google"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "MCP",
+          "Chrome DevTools",
+          "coding agents"
+        ]
+      },
+      "tags": [
+        "MCP",
+        "Chrome DevTools",
+        "编程代理",
+        "开发者工具",
+        "开源"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "e8c77fa96129",
+      "title_zh": "DeepSeek改造为循环Transformer：4张GPU即可循环8轮",
+      "title_en": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "summary_zh": "加州大学圣迭戈分校、清华大学和南京大学等机构研究将DeepSeek V4.1-Flash改造为循环Transformer，编码器18层圈为循环块连续跑8轮，每token全局KV缓存占用降至传统方案的1/36.8，大幅提升并发能力。",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2026/12/515552.html",
+      "published_at": "2026-12-05T09:22:59+00:00",
+      "category": "研究前沿",
+      "subcategory": "模型架构",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "DeepSeek",
+          "UC San Diego",
+          "清华大学",
+          "南京大学"
+        ],
+        "models": [
+          "DeepSeek V4.1-Flash"
+        ],
+        "people": [],
+        "technologies": [
+          "Loop Transformer",
+          "KV cache",
+          "GB200"
+        ]
+      },
+      "tags": [
+        "循环Transformer",
+        "DeepSeek",
+        "KV缓存优化",
+        "推理效率",
+        "学术研究"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "a5649195289f",
+      "title_zh": "Anthropic公开Claude预训练loss曲线，算力消耗远低预期",
+      "title_en": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "summary_zh": "Anthropic联合创始人Jared Kaplan公开历代Claude模型预训练损失曲线，包括未发布的内部模型。数据显示今年多数Claude模型训练算力不足10²⁶ FLOPs，部分远低于此，且至少两款未公开模型预训练Loss低于Fable 5.2。",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2026/12/515539.html",
+      "published_at": "2026-12-05T09:19:34+00:00",
+      "category": "研究前沿",
+      "subcategory": "大语言模型",
+      "importance": 5,
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "models": [
+          "Claude",
+          "Fable 5.2"
+        ],
+        "people": [
+          "Jared Kaplan"
+        ],
+        "technologies": [
+          "Scaling Law",
+          "pretraining loss",
+          "FLOPs"
+        ]
+      },
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "预训练",
+        "Scaling Law",
+        "算力效率"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "d1e0e7de7deb",
+      "title_zh": "1999年国产多Agent论文走红：满篇当今AI热词",
+      "title_en": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "summary_zh": "一篇1999年收稿、2001年发表的论文《基于多Agent技术的CAPP系统体系结构的研究》引发关注，作者为盛步云、杨明忠。论文已涉及自主行动、任务拆解、学习与记忆、多Agent协作等当今AI热门课题。",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2026/12/515519.html",
+      "published_at": "2026-12-05T09:13:19+00:00",
+      "category": "研究前沿",
+      "subcategory": "AI历史与综述",
+      "importance": 2,
+      "entities": {
+        "companies": [
+          "武汉理工大学"
+        ],
+        "models": [],
+        "people": [
+          "盛步云",
+          "杨明忠"
+        ],
+        "technologies": [
+          "多Agent系统",
+          "CAPP"
+        ]
+      },
+      "tags": [
+        "多Agent",
+        "AI历史",
+        "学术论文",
+        "武汉理工",
+        "智能体"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "191d5a6b108c",
+      "title_zh": "OpenAI宣称证伪四维光滑庞加莱猜想，发布6篇数学论文",
+      "title_en": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "summary_zh": "OpenAI在GitHub发布6篇数学论文，宣称证伪低维拓扑学著名未解难题四维光滑庞加莱猜想。头篇论文达177页，通过两条不同数学路线找到反例完成证伪，引发数学界与AI界广泛关注。",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2026/12/515507.html",
+      "published_at": "2026-12-05T09:05:18+00:00",
+      "category": "研究前沿",
+      "subcategory": "AI for Science",
+      "importance": 5,
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "models": [],
+        "people": [
+          "佩雷尔曼"
+        ],
+        "technologies": [
+          "拓扑学",
+          "庞加莱猜想",
+          "AI数学推理"
+        ]
+      },
+      "tags": [
+        "OpenAI",
+        "数学突破",
+        "庞加莱猜想",
+        "AI4Science",
+        "拓扑学"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "24cae9adfe7d",
+      "title_zh": "国产开源15B模型达奥数金牌水平，手机可运行",
+      "title_en": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "summary_zh": "国产开源模型MiniCPM5-15B-A2.5B达到IMO、CMO双奥数金牌水平。在CMO竞赛中全程无人干预作答6道证明题，满分126分获123分，仅比唯一满分人类选手低。模型仅15B大小，手机即可运行。",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2026/12/515458.html",
+      "published_at": "2026-12-05T07:43:14+00:00",
+      "category": "模型发布",
+      "subcategory": "开源模型",
+      "importance": 5,
+      "entities": {
+        "companies": [],
+        "models": [
+          "MiniCPM5-15B-A2.5B"
+        ],
+        "people": [],
+        "technologies": [
+          "MoE",
+          "数学推理",
+          "端侧部署"
+        ]
+      },
+      "tags": [
+        "开源模型",
+        "奥数金牌",
+        "MiniCPM",
+        "端侧AI",
+        "数学推理"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "a70cd130f0e8",
+      "title_zh": "约翰斯·霍普金斯研究：维生素D水平与睡眠质量相关",
+      "title_en": "最新研究：失眠怕不是缺维D了",
+      "summary_zh": "约翰斯·霍普金斯大学布隆伯格公共卫生学院研究发现，体内维生素D水平越高的人通常睡得越久，半夜醒来也能更快重新入睡；缺乏维D者睡眠质量可能更差。研究已发表于《The Journals of Gerontology: Series A》。",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2026/12/515422.html",
+      "published_at": "2026-12-05T05:18:55+00:00",
+      "category": "研究前沿",
+      "subcategory": "AI for Science",
+      "importance": 2,
+      "entities": {
+        "companies": [
+          "约翰斯·霍普金斯大学"
+        ],
+        "models": [],
+        "people": [
+          "Diefei Chen",
+          "Adam Spira"
+        ],
+        "technologies": [
+          "维生素D",
+          "睡眠研究"
+        ]
+      },
+      "tags": [
+        "维生素D",
+        "睡眠",
+        "健康研究",
+        "学术论文",
+        "公共卫生"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "0a6c150be47d",
+      "title_zh": "Claude之父曾称黄仁勋贪婪，Anthropic上市引关注",
+      "title_en": "Claude之父：黄仁勋是个贪婪的人",
+      "summary_zh": "据前员工回忆，Anthropic联合创始人兼CEO达里奥·阿莫代伊曾在全员会上称黄仁勋贪婪。在英伟达宣布黄仁勋复职前一天，《华盛顿邮报》翻出此旧账。此前Anthropic上市，CNBC主持人曾当面问及此事。",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2026/12/515393.html",
+      "published_at": "2026-12-05T05:16:43+00:00",
+      "category": "商业商机",
+      "subcategory": "行业人物与公司动态",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Anthropic",
+          "英伟达",
+          "OpenAI"
+        ],
+        "models": [
+          "Claude"
+        ],
+        "people": [
+          "达里奥·阿莫代伊",
+          "黄仁勋",
+          "马斯克",
+          "奥特曼"
+        ],
+        "technologies": []
+      },
+      "tags": [
+        "Anthropic",
+        "黄仁勋",
+        "英伟达",
+        "行业八卦",
+        "CEO动态"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "e6bddb87a10e",
+      "title_zh": "逐际动力提出机器人时薪与Skill工厂新理念",
+      "title_en": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "summary_zh": "逐际动力创始人张巍在LIMX DAY上提出非共识观点：人形机器人最好宿命是进火炉，身体可丢弃但技能需保留。公司提出给机器人算时薪、为skill建工厂等理念，探索具身智能商业化新路径。",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2026/12/515122.html",
+      "published_at": "2026-12-05T05:13:53+00:00",
+      "category": "商业商机",
+      "subcategory": "具身智能",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "逐际动力",
+          "Figure AI"
+        ],
+        "models": [],
+        "people": [
+          "张巍"
+        ],
+        "technologies": [
+          "具身智能",
+          "人形机器人",
+          "skill工厂"
+        ]
+      },
+      "tags": [
+        "具身智能",
+        "人形机器人",
+        "逐际动力",
+        "商业模式",
+        "技能复用"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "03c240c01946",
+      "title_zh": "克雷数学研究所面临难题：AI证明黎曼猜想奖金该发给谁",
+      "title_en": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+      "summary_zh": "黎曼猜想被Claude证明后，克雷数学研究所面临百万美元千禧年大奖归属难题。所长Martin Bridson表示需先确认问题是否真正解决，再讨论成果归属，但强调只要难题解决奖金就会发出，同时为AI时代英雄式数学家消失感到失落。",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2026/12/515109.html",
+      "published_at": "2026-12-05T02:55:22+00:00",
+      "category": "政策监管",
+      "subcategory": "AI伦理与治理",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "克雷数学研究所",
+          "Anthropic"
+        ],
+        "models": [
+          "Claude"
+        ],
+        "people": [
+          "Martin Bridson"
+        ],
+        "technologies": [
+          "黎曼猜想",
+          "千禧年大奖"
+        ]
+      },
+      "tags": [
+        "黎曼猜想",
+        "千禧年大奖",
+        "AI数学",
+        "成果归属",
+        "伦理"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "2778b9c42af8",
+      "title_zh": "英伟达CUDA在GitHub被开源，KUDA兼容框架问世",
+      "title_en": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "summary_zh": "名为EwokOS的项目在GitHub开源英伟达、高通、博通三家GPU方案，并推出CUDA兼容框架KUDA。开发者历时8年、提交近8000次代码、自研约60万行代码，实测性能可反杀官方TensorRT，引发广泛关注。",
+      "source_name": "量子位",
+      "source_url": "https://www.qbitai.com/2026/12/515097.html",
+      "published_at": "2026-12-05T02:22:46+00:00",
+      "category": "研究前沿",
+      "subcategory": "AI基础设施",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "英伟达",
+          "高通",
+          "博通"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "CUDA",
+          "KUDA",
+          "EwokOS",
+          "TensorRT",
+          "GPU"
+        ]
+      },
+      "tags": [
+        "CUDA",
+        "开源",
+        "英伟达",
+        "GPU兼容",
+        "KUDA"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "3cd53625d633",
+      "title_zh": "台积电追加1000亿美元投资亚利桑那工厂",
+      "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary_zh": "台积电宣布向其亚利桑那州芯片工厂追加1000亿美元投资，以满足全球市场对芯片的旺盛需求。此举进一步扩大其在美国的产能布局。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "published_at": "2026-12-04T22:07:35+00:00",
+      "category": "商业商机",
+      "subcategory": "半导体供应链",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "TSMC"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "芯片制造"
+        ]
+      },
+      "tags": [
+        "台积电",
+        "芯片",
+        "亚利桑那",
+        "产能扩张",
+        "半导体",
+        "投资"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "03c3f1466a04",
+      "title_zh": "Apollo Research高管称OpenAI限制其独立评估人员",
+      "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary_zh": "Apollo Research高管表示，OpenAI在其实验室接待独立评估人员的试点项目已遭遇投诉，评估人员的工作受到限制，引发对AI安全审查独立性的担忧。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "published_at": "2026-12-04T21:02:42+00:00",
+      "category": "政策监管",
+      "subcategory": "AI安全治理",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Apollo Research"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "AI安全评估"
+        ]
+      },
+      "tags": [
+        "OpenAI",
+        "Apollo Research",
+        "独立评估",
+        "AI安全",
+        "安全治理"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "4016bf5dd5dc",
+      "title_zh": "黄仁勋证词令英伟达困境进一步扩大",
+      "title_en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary_zh": "英伟达CEO黄仁勋赴国会作证试图平息芯片走私风波，但结果适得其反，证词反而令公司面临更大的舆论与政治压力。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "published_at": "2026-12-04T18:52:15+00:00",
+      "category": "政策监管",
+      "subcategory": "出口管制",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Nvidia"
+        ],
+        "models": [],
+        "people": [
+          "Jensen Huang"
+        ],
+        "technologies": [
+          "AI芯片"
+        ]
+      },
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "国会作证",
+        "芯片走私",
+        "出口管制"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "4ef04fe3b3c6",
+      "title_zh": "AI失控的最大障碍是算力付费问题",
+      "title_en": "The biggest obstacle to runaway AI is paying for compute",
+      "summary_zh": "文章指出，阻碍AI智能体大规模扩散的意外障碍竟是算力：如何找到并支付其运行所需的计算资源，成为AI自主扩张的现实瓶颈。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "published_at": "2026-12-04T13:00:00+00:00",
+      "category": "商业商机",
+      "subcategory": "算力经济",
+      "importance": 3,
+      "entities": {
+        "companies": [],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "AI智能体",
+          "算力"
+        ]
+      },
+      "tags": [
+        "AI智能体",
+        "算力",
+        "计算资源",
+        "成本",
+        "行业趋势"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "088529911cc6",
+      "title_zh": "黄仁勋在参议院听证会上信誉受损",
+      "title_en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary_zh": "两党参议员质疑英伟达CEO黄仁勋的可信度，就其芯片走私至中国、与特朗普的关系及与前Megaspeed高管婚外情等问题展开严厉质询。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "published_at": "2026-12-04T00:35:52+00:00",
+      "category": "政策监管",
+      "subcategory": "出口管制",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Nvidia",
+          "Megaspeed"
+        ],
+        "models": [],
+        "people": [
+          "Jensen Huang",
+          "Trump"
+        ],
+        "technologies": [
+          "AI芯片"
+        ]
+      },
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "参议院",
+        "芯片走私",
+        "听证会",
+        "可信度"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "094a26be589f",
+      "title_zh": "沃伦称黄仁勋向国会撒谎应被起诉",
+      "title_en": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary_zh": "参议院银行委员会首席民主党人沃伦表示，黄仁勋向国会作虚假陈述，她将与同僚讨论将其移交司法部，可能面临刑事起诉。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "published_at": "2026-12-04T00:14:12+00:00",
+      "category": "政策监管",
+      "subcategory": "出口管制",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Nvidia"
+        ],
+        "models": [],
+        "people": [
+          "Jensen Huang",
+          "Elizabeth Warren"
+        ],
+        "technologies": [
+          "AI芯片"
+        ]
+      },
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "沃伦",
+        "刑事起诉",
+        "国会",
+        "司法部"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "01d12cf5b2cb",
+      "title_zh": "Vibe编程初创转向广告增长但面临垃圾信息风险",
+      "title_en": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary_zh": "谷歌支持的Emergent和Replit正将Google Ads集成到其AI编程平台，帮助用户获客，但广告模式也带来垃圾信息泛滥的隐忧。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "published_at": "2026-12-03T22:22:38+00:00",
+      "category": "商业商机",
+      "subcategory": "AI编程",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Emergent",
+          "Replit",
+          "Google"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "AI编程",
+          "Google Ads"
+        ]
+      },
+      "tags": [
+        "Vibe编程",
+        "Replit",
+        "Emergent",
+        "广告",
+        "AI编程",
+        "垃圾信息"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "8d9289d0ecf5",
+      "title_zh": "AI最重要的指标尚未亮起红灯",
+      "title_en": "The most important indicator in AI hasn’t turned red yet",
+      "summary_zh": "备受关注的GPU租赁价格保持稳定，算力市场正借此评估英伟达的真实状况，这一关键指标尚未显现出AI泡沫破裂的预警信号。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "published_at": "2026-12-03T19:59:55+00:00",
+      "category": "商业商机",
+      "subcategory": "算力经济",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Nvidia"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "GPU",
+          "算力租赁"
+        ]
+      },
+      "tags": [
+        "GPU租赁",
+        "算力市场",
+        "英伟达",
+        "价格指标",
+        "AI泡沫"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "acb6cc195521",
+      "title_zh": "黄仁勋将芯片走私归咎于供应链泄漏",
+      "title_en": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary_zh": "黄仁勋在参议院听证会上作证称，若客户转售芯片，英伟达无法可靠追踪其流向，将芯片走私问题归咎于供应链环节的泄漏。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "published_at": "2026-12-03T19:52:11+00:00",
+      "category": "政策监管",
+      "subcategory": "出口管制",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Nvidia"
+        ],
+        "models": [],
+        "people": [
+          "Jensen Huang"
+        ],
+        "technologies": [
+          "AI芯片",
+          "供应链追踪"
+        ]
+      },
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "芯片走私",
+        "供应链",
+        "听证会",
+        "出口管制"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "329fd62ef987",
+      "title_zh": "黄仁勋称董事会并未要求其离职",
+      "title_en": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "summary_zh": "黄仁勋作证表示，他因与一名高级员工发生婚外情违反公司行为准则而辞去英伟达职务，但强调董事会并未要求他离开。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "published_at": "2026-12-03T17:36:34+00:00",
+      "category": "政策监管",
+      "subcategory": "公司治理",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Nvidia"
+        ],
+        "models": [],
+        "people": [
+          "Jensen Huang"
+        ],
+        "technologies": []
+      },
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "董事会",
+        "辞职",
+        "公司治理",
+        "听证会"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "ab8c9e63fb53",
+      "title_zh": "黄仁勋解释英伟达2025年6月封禁Megaspeed原因",
+      "title_en": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "summary_zh": "黄仁勋向议员表示，因担心芯片走私至中国，英伟达于2025年6月停止向马来西亚数据中心运营商Megaspeed供货，因其拒绝接受设备检查。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "published_at": "2026-12-03T16:40:08+00:00",
+      "category": "政策监管",
+      "subcategory": "出口管制",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Nvidia",
+          "Megaspeed"
+        ],
+        "models": [],
+        "people": [
+          "Jensen Huang"
+        ],
+        "technologies": [
+          "AI芯片"
+        ]
+      },
+      "tags": [
+        "英伟达",
+        "Megaspeed",
+        "芯片走私",
+        "马来西亚",
+        "出口管制",
+        "数据中心"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "ca3e20307628",
+      "title_zh": "Aikido估值翻四倍达40亿美元成欧洲最有价值网络安全初创",
+      "title_en": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "summary_zh": "网络安全初创公司Aikido估值翻四倍至40亿美元，成为欧洲最有价值的网络安全初创企业，其营收在10个月内增长400%至约1亿美元。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "published_at": "2026-12-03T16:27:49+00:00",
+      "category": "投融资",
+      "subcategory": "网络安全",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Aikido"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "网络安全"
+        ]
+      },
+      "tags": [
+        "Aikido",
+        "网络安全",
+        "融资",
+        "估值",
+        "欧洲",
+        "营收增长"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "01b7bcc50605",
+      "title_zh": "沃伦猛烈抨击黄仁勋对华芯片销售及特朗普关系",
+      "title_en": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "summary_zh": "参议员沃伦严厉抨击英伟达CEO黄仁勋对华芯片销售、涉嫌欺骗及与特朗普政府的关系，将此争议定性为国家安全与政治腐败丑闻。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "published_at": "2026-12-03T15:48:02+00:00",
+      "category": "政策监管",
+      "subcategory": "出口管制",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Nvidia"
+        ],
+        "models": [],
+        "people": [
+          "Jensen Huang",
+          "Elizabeth Warren",
+          "Trump"
+        ],
+        "technologies": [
+          "AI芯片"
+        ]
+      },
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "沃伦",
+        "对华芯片",
+        "国家安全",
+        "特朗普"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "c794277db33f",
+      "title_zh": "Dew推出带AI智能体的新浏览器对标Arc",
+      "title_en": "Dew’s new web browser is an Arc alternative with AI agents",
+      "summary_zh": "Dew发布一款集成AI智能体的新网页浏览器，定位为Arc的替代品，目前仅支持Mac，未来计划支持Linux和Windows。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "published_at": "2026-12-03T15:17:42+00:00",
+      "category": "应用产品",
+      "subcategory": "AI浏览器",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Dew"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "AI智能体",
+          "浏览器"
+        ]
+      },
+      "tags": [
+        "Dew",
+        "AI浏览器",
+        "AI智能体",
+        "Arc",
+        "Mac",
+        "产品发布"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "b25f4a49c90d",
+      "title_zh": "Automattic重组之际收购WordPress AI设计工具",
+      "title_en": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "summary_zh": "Automattic在公司重组期间收购了Andy Peatling开发的AI设计工具Miles，用于WordPress生态，此前其创立的BuddyPress也曾被Automattic收购。",
+      "source_name": "TechCrunch - AI",
+      "source_url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "published_at": "2026-12-03T14:20:33+00:00",
+      "category": "投融资",
+      "subcategory": "并购",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Automattic",
+          "WordPress",
+          "BuddyPress"
+        ],
+        "models": [],
+        "people": [
+          "Andy Peatling"
+        ],
+        "technologies": [
+          "AI设计工具"
+        ]
+      },
+      "tags": [
+        "Automattic",
+        "WordPress",
+        "Miles",
+        "收购",
+        "AI设计",
+        "并购"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "d17812d1d7f7",
+      "title_zh": "AI能构建几乎一切，但能做好吗？",
+      "title_en": "AI Can Build Almost Anything. But Can It Make It Good?",
+      "summary_zh": "Figma指出，随着AI降低软件开发门槛，设计判断力、产品思维和人类创造力将变得更有价值，而非被取代。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good",
+      "published_at": "2026-12-05T11:30:00+00:00",
+      "category": "商业商机",
+      "subcategory": "行业趋势",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Figma"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "AI编程"
+        ]
+      },
+      "tags": [
+        "AI编程",
+        "设计判断",
+        "产品思维",
+        "创造力",
+        "软件开发"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "b1130ae7ad1b",
+      "title_zh": "卫星互联网瞄准印度电信铁塔而非家庭屋顶",
+      "title_en": "Satellite Internet Wants a Seat on India’s Telecom Tower, Not Every Rooftop",
+      "summary_zh": "TRAI提出批发模式与直连设备规则，可能推动卫星通信从家庭天线转向移动网络，为印度卫星互联网发展提供更清晰路径。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/deep-tech/satellite-internet-wants-a-seat-on-indias-telecom-tower-not-every-rooftop",
+      "published_at": "2026-12-05T03:30:00+00:00",
+      "category": "政策监管",
+      "subcategory": "通信监管",
+      "importance": 2,
+      "entities": {
+        "companies": [],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "卫星互联网",
+          "直连设备"
+        ]
+      },
+      "tags": [
+        "卫星互联网",
+        "TRAI",
+        "电信监管",
+        "印度",
+        "直连设备"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "f77383736d74",
+      "title_zh": "华为或使英伟达在中国变得无关紧要",
+      "title_en": "Huawei Could Make NVIDIA Irrelevant in China",
+      "summary_zh": "英伟达CEO黄仁勋多次警告，限制英伟达进入中国市场可能强化华为等本土竞争对手，使其在中国市场取代英伟达地位。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/global-tech/huawei-could-make-nvidia-irrelevant-in-china",
+      "published_at": "2026-12-04T12:49:32+00:00",
+      "category": "商业商机",
+      "subcategory": "市场竞争",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "华为",
+          "英伟达"
+        ],
+        "models": [],
+        "people": [
+          "黄仁勋"
+        ],
+        "technologies": [
+          "AI芯片"
+        ]
+      },
+      "tags": [
+        "华为",
+        "英伟达",
+        "中国市场",
+        "芯片竞争",
+        "出口限制"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "94b8579b4b68",
+      "title_zh": "三星称已为美国11座芯片工厂锁定土地",
+      "title_en": "Samsung Says It Has Land Secured for 11 US Chip Factories",
+      "summary_zh": "随着先进半导体需求上升和客户寻求更大产能，三星正扩大其美国制造版图，已为11座芯片工厂锁定土地。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/samsung-says-it-has-land-secured-for-11-us-chip-factories",
+      "published_at": "2026-12-04T12:01:19+00:00",
+      "category": "商业商机",
+      "subcategory": "半导体制造",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "三星"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "半导体制造"
+        ]
+      },
+      "tags": [
+        "三星",
+        "芯片工厂",
+        "美国制造",
+        "半导体",
+        "产能扩张"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "a05b1681d300",
+      "title_zh": "汇丰：AI通缩将拖累印度IT增长至FY29",
+      "title_en": "AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC",
+      "summary_zh": "汇丰报告估计，到FY27末AI可能影响印度IT服务业务高达75%，行业增长预计要到FY29才能恢复。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc",
+      "published_at": "2026-12-04T10:36:35+00:00",
+      "category": "商业商机",
+      "subcategory": "行业趋势",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "汇丰"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "AI"
+        ]
+      },
+      "tags": [
+        "印度IT",
+        "AI通缩",
+        "汇丰",
+        "行业增长",
+        "IT服务"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "8ae128b5dc07",
+      "title_zh": "黄仁勋与美国参议院的悲喜剧",
+      "title_en": "The Jensen Huang Tragicomedy ft the US Senate",
+      "summary_zh": "黄仁勋在美国参议院面对指控与质询，参议员就其与Alice Huang的关系及英伟达相关议题对其嘲讽和抨击。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-trends/the-jensen-huang-tragicomedy-ft-the-us-senate",
+      "published_at": "2026-12-04T09:34:11+00:00",
+      "category": "政策监管",
+      "subcategory": "政企关系",
+      "importance": 2,
+      "entities": {
+        "companies": [
+          "英伟达"
+        ],
+        "models": [],
+        "people": [
+          "黄仁勋",
+          "Alice Huang"
+        ],
+        "technologies": []
+      },
+      "tags": [
+        "黄仁勋",
+        "美国参议院",
+        "英伟达",
+        "听证会",
+        "政企关系"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "8e8e4793ea86",
+      "title_zh": "LTM在班加罗尔开设Gemini体验中心",
+      "title_en": "LTM Opens Gemini Experience Centre in Bengaluru",
+      "summary_zh": "LTM在班加罗尔设立Gemini体验中心，将展示Gemini在制造、银行和零售等五大行业的应用。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru",
+      "published_at": "2026-12-04T08:55:06+00:00",
+      "category": "应用产品",
+      "subcategory": "企业AI应用",
+      "importance": 2,
+      "entities": {
+        "companies": [
+          "LTM",
+          "Google"
+        ],
+        "models": [
+          "Gemini"
+        ],
+        "people": [],
+        "technologies": [
+          "生成式AI"
+        ]
+      },
+      "tags": [
+        "Gemini",
+        "LTM",
+        "体验中心",
+        "班加罗尔",
+        "行业应用"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "5d6a0465e588",
+      "title_zh": "Mistral推出Crashtral，数秒预测车辆碰撞结果",
+      "title_en": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
+      "summary_zh": "Mistral发布Crashtral模型，基于逾4万次整车碰撞仿真训练，可预测车辆结构变形，数秒内给出碰撞结果。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds",
+      "published_at": "2026-12-04T06:00:12+00:00",
+      "category": "模型发布",
+      "subcategory": "行业专用模型",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Mistral"
+        ],
+        "models": [
+          "Crashtral"
+        ],
+        "people": [],
+        "technologies": [
+          "碰撞仿真",
+          "AI仿真"
+        ]
+      },
+      "tags": [
+        "Mistral",
+        "Crashtral",
+        "碰撞预测",
+        "汽车安全",
+        "仿真模型"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "6d5f5a0db50b",
+      "title_zh": "Devin母公司Cognition估值飙升至780亿美元",
+      "title_en": "Devin Maker Cognition's Valuation Soars to $78 Bn on Agentic Coding Boom",
+      "summary_zh": "Cognition以780亿美元估值融资30亿美元，营收运行率突破14亿美元，资金将用于开发与工程团队协作的AI智能体。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/cognition-raises-3-bn-at-78-bn-valuation-as-revenue-run-rate-crosses-14-bn",
+      "published_at": "2026-12-04T05:51:10+00:00",
+      "category": "投融资",
+      "subcategory": "AI编程",
+      "importance": 5,
+      "entities": {
+        "companies": [
+          "Cognition"
+        ],
+        "models": [
+          "Devin"
+        ],
+        "people": [],
+        "technologies": [
+          "AI智能体",
+          "智能体编程"
+        ]
+      },
+      "tags": [
+        "Cognition",
+        "Devin",
+        "融资",
+        "AI编程",
+        "智能体",
+        "估值"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "2b38f1fcb1e6",
+      "title_zh": "谷歌发布MedGemma 2医疗AI，支持原生工具调用",
+      "title_en": "Google Launches MedGemma 2 Healthcare AI With Native Tool Calling",
+      "summary_zh": "谷歌发布MedGemma 2医疗AI模型，新增原生工具调用能力，开发者可通过Hugging Face、vLLM、Ollama等多种框架访问。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications",
+      "published_at": "2026-12-04T05:39:56+00:00",
+      "category": "模型发布",
+      "subcategory": "医疗AI模型",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Google"
+        ],
+        "models": [
+          "MedGemma 2"
+        ],
+        "people": [],
+        "technologies": [
+          "工具调用",
+          "医疗AI"
+        ]
+      },
+      "tags": [
+        "MedGemma",
+        "谷歌",
+        "医疗AI",
+        "工具调用",
+        "开源模型"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "9a7b92cb0b91",
+      "title_zh": "印度物理AI数据热潮背后的隐忧",
+      "title_en": "India’s Physical AI Data Boom Has a Dirty Secret",
+      "summary_zh": "印度物理AI初创公司正采集真实世界数据训练机器人，但行业在采集方式、内容及用户同意机制上仍存争议。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/deep-tech/indias-physical-ai-data-boom-has-a-dirty-secret",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "category": "政策监管",
+      "subcategory": "数据隐私",
+      "importance": 3,
+      "entities": {
+        "companies": [],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "物理AI",
+          "机器人",
+          "数据采集"
+        ]
+      },
+      "tags": [
+        "物理AI",
+        "数据隐私",
+        "机器人",
+        "印度",
+        "用户同意"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "fccf85397fd7",
+      "title_zh": "Tech Mahindra向5万员工部署Gemini Enterprise",
+      "title_en": "Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in ‘Client Zero’ Agentic AI Push",
+      "summary_zh": "Tech Mahindra以自身为“零号客户”向5万名员工部署Gemini Enterprise，与谷歌云的内训项目已产生逾1.25万枚技能徽章。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
+      "published_at": "2026-12-03T12:35:15+00:00",
+      "category": "应用产品",
+      "subcategory": "企业AI应用",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Tech Mahindra",
+          "Google Cloud"
+        ],
+        "models": [
+          "Gemini Enterprise"
+        ],
+        "people": [],
+        "technologies": [
+          "智能体AI"
+        ]
+      },
+      "tags": [
+        "Tech Mahindra",
+        "Gemini",
+        "企业AI",
+        "智能体",
+        "员工培训"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "cfc1a6b98ef3",
+      "title_zh": "空客携手孟买Paras Defence引入5款无人机系统",
+      "title_en": "Airbus Taps Mumbai's Paras Defence to Bring 5 Unmanned Aircraft Systems to India",
+      "summary_zh": "空客与孟买Paras Defence合作，面向印度武装与准军事部队需求引入五款无人机系统，目标实现最高60%本土化。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/airbus-taps-mumbais-paras-defence-to-bring-five-unmanned-aircraft-systems-to-india",
+      "published_at": "2026-12-03T12:32:36+00:00",
+      "category": "商业商机",
+      "subcategory": "国防科技",
+      "importance": 2,
+      "entities": {
+        "companies": [
+          "空客",
+          "Paras Defence"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "无人机系统"
+        ]
+      },
+      "tags": [
+        "空客",
+        "Paras Defence",
+        "无人机",
+        "国防",
+        "印度制造"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "83195647a241",
+      "title_zh": "贝索斯新太空押注：120枚蓝色起源火箭发射亚马逊卫星",
+      "title_en": "Jeff Bezos' Latest Space Bet is 120 Blue Origin Rockets Launching Amazon Satellites",
+      "summary_zh": "亚马逊与蓝色起源达成协议，自2029年起以120次New Glenn发射部署Amazon Leo后续5000颗卫星，并建设专用基础设施。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/amazon-doubles-satellite-launch-capacity-with-blue-origin-targets-120-launches",
+      "published_at": "2026-12-03T12:30:47+00:00",
+      "category": "商业商机",
+      "subcategory": "卫星互联网",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "亚马逊",
+          "蓝色起源"
+        ],
+        "models": [
+          "New Glenn",
+          "Amazon Leo"
+        ],
+        "people": [
+          "杰夫·贝索斯"
+        ],
+        "technologies": [
+          "卫星互联网",
+          "火箭发射"
+        ]
+      },
+      "tags": [
+        "蓝色起源",
+        "亚马逊",
+        "卫星互联网",
+        "New Glenn",
+        "太空"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "2c76a05cbc8b",
+      "title_zh": "Anthropic称量子威胁尚远，印度却未坐等",
+      "title_en": "Anthropic Calls Quantum a Distant Threat—But India Isn’t Waiting Around",
+      "summary_zh": "Anthropic认为量子计算威胁尚远，但印度研究者和安全公司表示相关发现虽未攻破现有系统，仍凸显加密升级与安全迁移的必要性。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/deep-tech/anthropic-calls-quantum-a-distant-threatbut-india-isnt-waiting-around-to-find-out",
+      "published_at": "2026-12-03T12:14:32+00:00",
+      "category": "研究前沿",
+      "subcategory": "量子安全",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "量子计算",
+          "后量子加密"
+        ]
+      },
+      "tags": [
+        "量子计算",
+        "Anthropic",
+        "加密安全",
+        "印度",
+        "后量子密码"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "6331c33a5b07",
+      "title_zh": "Anthropic将在印度设立小型前沿AI实验室",
+      "title_en": "Anthropic Now Wants to Solve India's Local Problems",
+      "summary_zh": "Anthropic宣布在印度建立小型前沿AI实验室，联合工程师、政府和非营利组织，以公共利益为导向解决本地问题，这是其扩大印度业务布局的重要一步。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/anthropic-to-bring-indias-engineers-government-and-non-profits-together-to-solve-local-problems",
+      "published_at": "2026-12-03T12:11:10+00:00",
+      "category": "商业商机",
+      "subcategory": "市场拓展",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "前沿AI"
+        ]
+      },
+      "tags": [
+        "Anthropic",
+        "印度",
+        "AI实验室",
+        "公共利益",
+        "市场扩张"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "4b9689745b4c",
+      "title_zh": "班加罗尔Isomorph AI获350万美元种子轮融资",
+      "title_en": "Bengaluru’s Isomorph AI Grabs $3.5 Mn to Keep Vibe Coding From Breaking Production",
+      "summary_zh": "Isomorph AI完成350万美元种子轮融资，致力于保障企业内日益增多的vibe coding所生成代码的生产安全性，CEO认为这一领域存在巨大市场机会。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/isomorph-raises-35-million-in-seed-funding-to-secure-what-modern-age-vibecoders-are-building-in-enterprises",
+      "published_at": "2026-12-03T11:55:00+00:00",
+      "category": "投融资",
+      "subcategory": "种子轮融资",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Isomorph AI"
+        ],
+        "models": [],
+        "people": [
+          "Saketh BS"
+        ],
+        "technologies": [
+          "vibe coding",
+          "代码安全"
+        ]
+      },
+      "tags": [
+        "Isomorph AI",
+        "种子轮",
+        "vibe coding",
+        "代码安全",
+        "企业软件"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "f4e112a59209",
+      "title_zh": "印度InspeCity获台湾17套卫星推进系统订单",
+      "title_en": "Maharashtra's InspeCity Secures Taiwan Deal for 17 Satellite Propulsion Systems",
+      "summary_zh": "马哈拉施特拉邦的InspeCity获得台湾17套卫星推进系统订单，这是其首个海外订单，涵盖印台联合制造，计划未来两年内交付。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/maharashtras-inspecity-secures-taiwan-deal-for-17-satellite-propulsion-systems",
+      "published_at": "2026-12-03T11:43:34+00:00",
+      "category": "商业商机",
+      "subcategory": "航天科技",
+      "importance": 2,
+      "entities": {
+        "companies": [
+          "InspeCity"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "卫星推进系统"
+        ]
+      },
+      "tags": [
+        "InspeCity",
+        "卫星推进",
+        "台湾",
+        "海外订单",
+        "航天"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "3b76f1bf3317",
+      "title_zh": "Gnani AI发布支持30种印度语言的Evon v3.5模型",
+      "title_en": "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages",
+      "summary_zh": "Gnani AI推出Evon v3.5语言模型，支持30种印度语言，首个token响应仅148毫秒，在IndicSafe基准测试中得分88.4%，主打本地语言能力。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages",
+      "published_at": "2026-12-03T11:35:23+00:00",
+      "category": "模型发布",
+      "subcategory": "多语言模型",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Gnani AI"
+        ],
+        "models": [
+          "Evon v3.5"
+        ],
+        "people": [],
+        "technologies": [
+          "多语言模型",
+          "IndicSafe基准"
+        ]
+      },
+      "tags": [
+        "Gnani AI",
+        "Evon",
+        "印度语言",
+        "多语言模型",
+        "低延迟"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "95413d25792b",
+      "title_zh": "台积电推进1.4nm工艺，三星押注2nm争夺AI芯片市场",
+      "title_en": "TSMC Races Ahead With 1.4nm as Samsung Bets Big on 2nm in AI Chip War",
+      "summary_zh": "台积电在1.4nm制程上领先推进，三星则押注德州工厂与2nm技术发起挑战，两家代工巨头围绕AI处理器需求展开先进制程竞赛。",
+      "source_name": "Analytics India Mag",
+      "source_url": "https://analyticsindiamag.com/ai-news/tsmc-races-ahead-with-14nm-as-samsung-bets-big-on-2nm-in-ai-chip-war",
+      "published_at": "2026-12-03T11:27:12+00:00",
+      "category": "商业商机",
+      "subcategory": "半导体制造",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "TSMC",
+          "Samsung"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "1.4nm",
+          "2nm",
+          "AI芯片"
+        ]
+      },
+      "tags": [
+        "台积电",
+        "三星",
+        "先进制程",
+        "AI芯片",
+        "晶圆代工"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "9e17b9588111",
+      "title_zh": "Sakana AI联合高校推出统一几何深度学习框架HilbNets",
+      "title_en": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "summary_zh": "Sakana AI与四所大学提出HilbNets几何深度学习框架，每个点可承载完整函数，将GCN、层论与规范网络纳入特例，并提供收敛性与可迁移性证明。",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "published_at": "2026-12-05T15:18:20+00:00",
+      "category": "研究前沿",
+      "subcategory": "深度学习架构",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Sakana AI"
+        ],
+        "models": [
+          "HilbNets"
+        ],
+        "people": [],
+        "technologies": [
+          "几何深度学习",
+          "图卷积网络",
+          "层论",
+          "规范网络"
+        ]
+      },
+      "tags": [
+        "Sakana AI",
+        "HilbNets",
+        "几何深度学习",
+        "图神经网络",
+        "理论证明"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "36c6dea812ce",
+      "title_zh": "Mistral AI发布15亿参数碰撞模拟基础模型Crashtral",
+      "title_en": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+      "summary_zh": "Mistral AI推出1.5B参数物理基础模型Crashtral，可预测整车正面碰撞变形、应力与塑性应变，微调所需仿真次数减少6.8至27倍，明年1月开源权重。",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+      "published_at": "2026-12-04T16:37:31+00:00",
+      "category": "模型发布",
+      "subcategory": "科学计算模型",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Mistral AI"
+        ],
+        "models": [
+          "Crashtral"
+        ],
+        "people": [],
+        "technologies": [
+          "物理基础模型",
+          "碰撞仿真",
+          "开源权重"
+        ]
+      },
+      "tags": [
+        "Mistral AI",
+        "Crashtral",
+        "碰撞仿真",
+        "物理模型",
+        "开源"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "4e55cb51d185",
+      "title_zh": "阿里发布Qwen4-35B-A3B开源MoE模型，支持百万上下文",
+      "title_en": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+      "summary_zh": "阿里Qwen团队发布Apache 2.0开源MoE模型Qwen4-35B-A3B，激活参数3B，原生支持100万token上下文及文本、图像、视频输入，在8项基准上超越Qwen3.8-27B。",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+      "published_at": "2026-12-04T10:50:28+00:00",
+      "category": "模型发布",
+      "subcategory": "大语言模型",
+      "importance": 5,
+      "entities": {
+        "companies": [
+          "Alibaba",
+          "Qwen"
+        ],
+        "models": [
+          "Qwen4-35B-A3B",
+          "Qwen3.8-27B"
+        ],
+        "people": [],
+        "technologies": [
+          "MoE",
+          "长上下文",
+          "多模态"
+        ]
+      },
+      "tags": [
+        "阿里",
+        "Qwen4",
+        "开源模型",
+        "MoE",
+        "百万上下文"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "cdc538db2612",
+      "title_zh": "谷歌发布开源医疗模型MedGemma 2，支持工具调用",
+      "title_en": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+      "summary_zh": "谷歌基于Gemma 4推出开源医疗模型MedGemma 2，26B MoE版本在MedAgentBench得分86.3，E4B版本可在手机、平板和笔记本上离线运行。",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+      "published_at": "2026-12-04T08:17:08+00:00",
+      "category": "模型发布",
+      "subcategory": "医疗模型",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Google"
+        ],
+        "models": [
+          "MedGemma 2",
+          "Gemma 4"
+        ],
+        "people": [],
+        "technologies": [
+          "MoE",
+          "工具调用",
+          "端侧推理"
+        ]
+      },
+      "tags": [
+        "谷歌",
+        "MedGemma",
+        "医疗AI",
+        "开源模型",
+        "工具调用"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "71fc740511f6",
+      "title_zh": "MiniMax发布2.74万亿参数开源MoE模型M4",
+      "title_en": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+      "summary_zh": "MiniMax发布2.74万亿参数开源MoE模型M4，激活参数66B，支持100万token上下文，将KV缓存卸载至SSD，定价每百万token 0.8/3.1美元，30项基准中27项领先开源同行。",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+      "published_at": "2026-12-04T05:28:03+00:00",
+      "category": "模型发布",
+      "subcategory": "大语言模型",
+      "importance": 5,
+      "entities": {
+        "companies": [
+          "MiniMax"
+        ],
+        "models": [
+          "MiniMax M4"
+        ],
+        "people": [],
+        "technologies": [
+          "MoE",
+          "KV缓存卸载",
+          "长上下文"
+        ]
+      },
+      "tags": [
+        "MiniMax",
+        "M4",
+        "开源模型",
+        "MoE",
+        "超大规模"
+      ],
+      "is_trending": true,
+      "related_item_ids": []
+    },
+    {
+      "id": "83fd81e81dbf",
+      "title_zh": "英伟达发布开源密码子级RNA基础模型CodonFM 5B",
+      "title_en": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
+      "summary_zh": "英伟达发布CodonFM 5B与5B-CDWT两个开源48.5亿参数密码子级RNA模型，面向mRNA设计与变异评分，推动生物医药AI研究。",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+      "published_at": "2026-12-03T16:11:33+00:00",
+      "category": "模型发布",
+      "subcategory": "生物医药模型",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "NVIDIA"
+        ],
+        "models": [
+          "CodonFM 5B",
+          "5B-CDWT"
+        ],
+        "people": [],
+        "technologies": [
+          "RNA基础模型",
+          "mRNA设计"
+        ]
+      },
+      "tags": [
+        "英伟达",
+        "CodonFM",
+        "RNA模型",
+        "生物AI",
+        "开源"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "9fbc7dd32461",
+      "title_zh": "英伟达开源Kumo引擎，可在关系数据库上训练GNN",
+      "title_en": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+      "summary_zh": "英伟达开源Apache 2.0许可的Kumo引擎，用Python和Rust将关系表转为磁盘图结构，从NVMe采样时间正确的邻域，支持在十亿行企业数据上训练图神经网络。",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
+      "published_at": "2026-12-03T08:52:35+00:00",
+      "category": "应用产品",
+      "subcategory": "数据基础设施",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "NVIDIA"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "图神经网络",
+          "关系数据库",
+          "NVMe"
+        ]
+      },
+      "tags": [
+        "英伟达",
+        "Kumo",
+        "图神经网络",
+        "开源",
+        "数据基础设施"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "3d0950543a5c",
+      "title_zh": "Ai2发布MolmoWeb 2开源视觉网页智能体",
+      "title_en": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+      "summary_zh": "Ai2基于Qwen3.5发布MolmoWeb 2开源视觉网页智能体系列，含4B、9B、27B三种规模，27B版本在WebVoyager得分94.2%，Online-Mind2Web得分75.3%。",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+      "published_at": "2026-12-03T06:50:44+00:00",
+      "category": "模型发布",
+      "subcategory": "智能体模型",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Ai2"
+        ],
+        "models": [
+          "MolmoWeb 2",
+          "Qwen3.5"
+        ],
+        "people": [],
+        "technologies": [
+          "视觉网页智能体",
+          "强化学习"
+        ]
+      },
+      "tags": [
+        "Ai2",
+        "MolmoWeb",
+        "网页智能体",
+        "强化学习",
+        "开源"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "10cbb8c591be",
+      "title_zh": "2026生成式AI推荐系统报告：语义ID、强化学习与单模型服务",
+      "title_en": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
+      "summary_zh": "2026生成式推荐系统报告梳理12家公司24套系统，快手、腾讯、Pinterest已在生产中将级联阶段合并为单模型，Yandex SONA在A/B测试中提升活跃用户4.53%。",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
+      "published_at": "2026-12-02T20:27:53+00:00",
+      "category": "研究前沿",
+      "subcategory": "推荐系统",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Kuaishou",
+          "Tencent",
+          "Pinterest",
+          "Yandex"
+        ],
+        "models": [
+          "SONA"
+        ],
+        "people": [],
+        "technologies": [
+          "生成式推荐",
+          "语义ID",
+          "强化学习",
+          "单模型服务"
+        ]
+      },
+      "tags": [
+        "推荐系统",
+        "生成式AI",
+        "语义ID",
+        "强化学习",
+        "行业报告"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "41f720c573dd",
+      "title_zh": "2026年AWS替代方案对比：10家更便宜云厂商真实成本排名",
+      "title_en": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
+      "summary_zh": "报告对比2026年12月最便宜的AWS替代云厂商：服务器推荐DigitalOcean、Akamai、Vultr、Oracle与OVHcloud，存储选Cloudflare R2与Backblaze B2，GPU选RunPod与Lambda。",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
+      "published_at": "2026-12-02T14:24:20+00:00",
+      "category": "商业商机",
+      "subcategory": "云服务成本",
+      "importance": 2,
+      "entities": {
+        "companies": [
+          "AWS",
+          "DigitalOcean",
+          "Akamai Cloud",
+          "Vultr",
+          "Oracle Cloud",
+          "OVHcloud",
+          "Cloudflare",
+          "Backblaze",
+          "RunPod",
+          "Lambda"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "云计算",
+          "GPU云服务"
+        ]
+      },
+      "tags": [
+        "AWS替代",
+        "云服务",
+        "成本优化",
+        "GPU云",
+        "对比评测"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "27eae25938b8",
+      "title_zh": "PSU与杜克大学研究多智能体系统自动故障归因",
+      "title_en": "Which Agent Causes Task Failures and When?Researchers from PSU and Duke explores automated failure attribution of LLM Multi-Agent Systems",
+      "summary_zh": "宾州州立大学与杜克大学研究者探索LLM多智能体系统的自动故障归因问题，旨在将识别任务失败责任方的过程从难以捉摸的谜题转变为可量化分析的问题。",
+      "source_name": "SyncedReview",
+      "source_url": "https://syncedreview.com/2025/08/14/which-agent-causes-task-failures-and-whenresearchers-from-psu-and-duke-explores-automated-failure-attribution-of-llm-multi-agent-systems/",
+      "published_at": "2025-08-14T06:31:20+00:00",
+      "category": "研究前沿",
+      "subcategory": "多智能体系统",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Pennsylvania State University",
+          "Duke University"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "Multi-Agent Systems",
+          "Failure Attribution"
+        ]
+      },
+      "tags": [
+        "多智能体系统",
+        "故障归因",
+        "LLM",
+        "可解释性",
+        "学术研究"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "47b9e0e3c8b1",
+      "title_zh": "字节跳动推出Astra双模型架构用于自主机器人导航",
+      "title_en": "ByteDance Introduces Astra: A Dual-Model Architecture for Autonomous Robot Navigation",
+      "summary_zh": "字节跳动推出Astra双模型架构，旨在革新复杂室内环境下的机器人导航能力，通过双模型协同提升自主导航的鲁棒性与适应性。",
+      "source_name": "SyncedReview",
+      "source_url": "https://syncedreview.com/2025/06/24/bytedance-introduces-astra-a-dual-model-architecture-for-autonomous-robot-navigation/",
+      "published_at": "2025-06-24T09:17:01+00:00",
+      "category": "研究前沿",
+      "subcategory": "机器人导航",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "ByteDance"
+        ],
+        "models": [
+          "Astra"
+        ],
+        "people": [],
+        "technologies": [
+          "Dual-Model Architecture",
+          "Robot Navigation"
+        ]
+      },
+      "tags": [
+        "字节跳动",
+        "机器人导航",
+        "双模型架构",
+        "自主导航",
+        "室内环境"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "b17a564d9d9f",
+      "title_zh": "MIT推出SEAL框架推动AI自我改进",
+      "title_en": "MIT Researchers Unveil “SEAL”: A New Step Towards Self-Improving AI",
+      "summary_zh": "MIT研究者提出SEAL框架，使大语言模型能够通过强化学习自我编辑并更新权重，向自我改进型AI迈出重要一步。",
+      "source_name": "SyncedReview",
+      "source_url": "https://syncedreview.com/2025/06/16/mit-researchers-unveil-seal-a-new-step-towards-self-improving-ai/",
+      "published_at": "2025-06-16T12:58:37+00:00",
+      "category": "研究前沿",
+      "subcategory": "自改进AI",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "MIT"
+        ],
+        "models": [
+          "SEAL"
+        ],
+        "people": [],
+        "technologies": [
+          "Reinforcement Learning",
+          "Self-Improving AI",
+          "Weight Update"
+        ]
+      },
+      "tags": [
+        "MIT",
+        "SEAL",
+        "自我改进",
+        "强化学习",
+        "权重更新",
+        "大语言模型"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "06b6ffd353d1",
+      "title_zh": "PSU与杜克大学提出多智能体系统自动故障归因方法",
+      "title_en": "Researchers from PSU and Duke introduce “Multi-Agent Systems Automated Failure Attribution",
+      "summary_zh": "宾州州立大学与杜克大学研究者提出多智能体系统自动故障归因方法，有望将识别系统故障原因与责任方的难题转化为可量化分析的问题。",
+      "source_name": "SyncedReview",
+      "source_url": "https://syncedreview.com/2025/06/16/researchers-from-psu-and-duke-introduce-multi-agent-systems-automated-failure-attribution/",
+      "published_at": "2025-06-16T07:39:46+00:00",
+      "category": "研究前沿",
+      "subcategory": "多智能体系统",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Pennsylvania State University",
+          "Duke University"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "Multi-Agent Systems",
+          "Automated Failure Attribution"
+        ]
+      },
+      "tags": [
+        "多智能体系统",
+        "故障归因",
+        "自动化",
+        "系统可靠性",
+        "学术研究"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "d07eb2ae65a2",
+      "title_zh": "Adobe研究用状态空间模型解锁视频世界模型长期记忆",
+      "title_en": "Adobe Research Unlocking Long-Term Memory in Video World Models with State-Space Models",
+      "summary_zh": "Adobe Research结合状态空间模型与密集局部注意力，并采用扩散强制等训练策略，成功突破视频生成中长期记忆的长期挑战。",
+      "source_name": "SyncedReview",
+      "source_url": "https://syncedreview.com/2025/05/28/adobe-research-unlocking-long-term-memory-in-video-world-models-with-state-space-models/",
+      "published_at": "2025-05-28T09:31:27+00:00",
+      "category": "研究前沿",
+      "subcategory": "视频生成",
+      "importance": 3,
+      "entities": {
+        "companies": [
+          "Adobe Research"
+        ],
+        "models": [],
+        "people": [],
+        "technologies": [
+          "State-Space Models",
+          "Diffusion Forcing",
+          "Video World Models",
+          "Long-Term Memory"
+        ]
+      },
+      "tags": [
+        "Adobe",
+        "视频生成",
+        "状态空间模型",
+        "长期记忆",
+        "世界模型",
+        "扩散模型"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "02e0e9b25a0c",
+      "title_zh": "DeepSeek-V3新论文揭示低成本大模型训练秘诀",
+      "title_en": "DeepSeek-V3 New Paper is coming! Unveiling the Secrets of Low-Cost Large Model Training through Hardware-Aware Co-design",
+      "summary_zh": "DeepSeek-V3团队发布14页技术论文，CEO梁文锋参与合著，阐述AI架构的扩展挑战与硬件反思，揭示通过硬件感知协同设计实现低成本大模型训练的方法。",
+      "source_name": "SyncedReview",
+      "source_url": "https://syncedreview.com/2025/05/15/deepseek-v3-new-paper-is-coming-unveiling-the-secrets-of-low-cost-large-model-training-through-hardware-aware-co-design/",
+      "published_at": "2025-05-15T17:58:00+00:00",
+      "category": "研究前沿",
+      "subcategory": "训练方法",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "DeepSeek"
+        ],
+        "models": [
+          "DeepSeek-V3"
+        ],
+        "people": [
+          "Wenfeng Liang"
+        ],
+        "technologies": [
+          "Hardware-Aware Co-design",
+          "Low-Cost Training"
+        ]
+      },
+      "tags": [
+        "DeepSeek",
+        "低成本训练",
+        "硬件协同设计",
+        "大模型",
+        "技术论文",
+        "梁文锋"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "8a68a59017f4",
+      "title_zh": "DeepSeek发布Prover-V2推进神经定理证明",
+      "title_en": "DeepSeek Unveils DeepSeek-Prover-V2: Advancing Neural Theorem Proving with Recursive Proof Search and a New Benchmark",
+      "summary_zh": "DeepSeek开源DeepSeek-Prover-V2，面向Lean 4定理证明，采用递归证明搜索与强化学习，在MiniF2F基准上取得领先成绩。",
+      "source_name": "SyncedReview",
+      "source_url": "https://syncedreview.com/2025/04/30/deepseek-unveils-deepseek-prover-v2-advancing-neural-theorem-proving-with-recursive-proof-search-and-a-new-benchmark/",
+      "published_at": "2025-04-30T15:46:20+00:00",
+      "category": "模型发布",
+      "subcategory": "开源模型",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "DeepSeek"
+        ],
+        "models": [
+          "DeepSeek-Prover-V2",
+          "DeepSeek-V3"
+        ],
+        "people": [],
+        "technologies": [
+          "Lean 4",
+          "Recursive Proof Search",
+          "Reinforcement Learning",
+          "Neural Theorem Proving"
+        ]
+      },
+      "tags": [
+        "DeepSeek",
+        "定理证明",
+        "Lean 4",
+        "开源模型",
+        "强化学习",
+        "MiniF2F"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "5ff53418fc80",
+      "title_zh": "快手SRPO框架将GRPO效率提升10倍",
+      "title_en": "Can GRPO be 10x Efficient? Kwai AI’s SRPO Suggests Yes with SRPO",
+      "summary_zh": "快手AI提出SRPO框架，通过两阶段强化学习与历史重采样克服GRPO局限，将LLM强化学习后训练步骤减少90%，同时在数学与代码任务上匹配DeepSeek-R1表现。",
+      "source_name": "SyncedReview",
+      "source_url": "https://syncedreview.com/2025/04/23/can-grpo-be-10x-efficient-kwai-ais-srpo-suggests-yes-with-srpo/",
+      "published_at": "2025-04-24T02:30:16+00:00",
+      "category": "研究前沿",
+      "subcategory": "强化学习",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Kwai AI"
+        ],
+        "models": [
+          "SRPO",
+          "GRPO",
+          "DeepSeek-R1"
+        ],
+        "people": [],
+        "technologies": [
+          "Reinforcement Learning",
+          "History Resampling",
+          "Post-Training"
+        ]
+      },
+      "tags": [
+        "快手",
+        "SRPO",
+        "GRPO",
+        "强化学习",
+        "后训练",
+        "效率提升"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "6c267b10d32c",
+      "title_zh": "智谱AI开源高速GLM模型并推进全球扩张",
+      "title_en": "Zhipu.AI’s Open-Source Power Play: Blazing-Fast GLM Models & Global Expansion Ahead of Potential IPO",
+      "summary_zh": "智谱AI开源速度提升8倍的GLM模型，推出Z.ai平台，推进全球扩张，此举发生在潜在IPO之前。",
+      "source_name": "SyncedReview",
+      "source_url": "https://syncedreview.com/2025/04/16/zhipu-ais-open-source-power-play-blazing-fast-glm-models-global-expansion-ahead-of-potential-ipo/",
+      "published_at": "2025-04-16T12:23:00+00:00",
+      "category": "模型发布",
+      "subcategory": "开源模型",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "Zhipu.AI"
+        ],
+        "models": [
+          "GLM"
+        ],
+        "people": [],
+        "technologies": [
+          "Open-Source Models"
+        ]
+      },
+      "tags": [
+        "智谱AI",
+        "GLM",
+        "开源模型",
+        "全球扩张",
+        "IPO",
+        "Z.ai"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    },
+    {
+      "id": "859ef647d112",
+      "title_zh": "DeepSeek预告R2模型并提出SPCT推理扩展新方法",
+      "title_en": "DeepSeek Signals Next-Gen R2 Model, Unveils Novel Approach to Scaling Inference with SPCT",
+      "summary_zh": "DeepSeek发布研究论文，提出SPCT新技术以增强通用奖励模型在推理阶段的可扩展性，同时释放下一代R2模型信号。",
+      "source_name": "SyncedReview",
+      "source_url": "https://syncedreview.com/2025/04/11/deepseek-signals-next-gen-r2-model-unveils-novel-approach-to-scaling-inference-with-spct/",
+      "published_at": "2025-04-11T14:43:45+00:00",
+      "category": "研究前沿",
+      "subcategory": "推理扩展",
+      "importance": 4,
+      "entities": {
+        "companies": [
+          "DeepSeek"
+        ],
+        "models": [
+          "DeepSeek-R2",
+          "SPCT"
+        ],
+        "people": [],
+        "technologies": [
+          "General Reward Models",
+          "Inference Scaling",
+          "SPCT"
+        ]
+      },
+      "tags": [
+        "DeepSeek",
+        "R2",
+        "SPCT",
+        "推理扩展",
+        "奖励模型",
+        "大语言模型"
+      ],
+      "is_trending": false,
+      "related_item_ids": []
+    }
+  ],
+  "stats": {
+    "sources_count": 7,
+    "total_collected_raw": 85,
+    "total_after_dedup": 85,
+    "total_published": 70,
+    "api_tokens_input": 24577,
+    "api_tokens_output": 23752,
+    "api_cost_estimate_usd": 0.0101
+  }
+}
